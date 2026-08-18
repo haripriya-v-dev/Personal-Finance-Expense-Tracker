@@ -293,7 +293,6 @@ app.get('/api/analytics/category-breakdown', authenticateToken, async (req, res)
 });
 
 
-// Start Server at the very end
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
